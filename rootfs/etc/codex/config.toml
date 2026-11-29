@@ -1,0 +1,33 @@
+[tui.keymap.list]
+move_left = ["j", "left", "ctrl-h"]
+move_down = ["k", "down", "ctrl-n", "ctrl-j"]
+move_up = ["l", "up", "ctrl-p", "ctrl-k"]
+move_right = [";", "right", "ctrl-l"]
+
+[tui.keymap.pager]
+scroll_down = ["k", "down"]
+scroll_up = ["l", "up"]
+
+[tui.keymap.vim_normal]
+move_left = ["j", "left"]
+move_down = ["k", "down"]
+move_up = ["l", "up"]
+move_right = [";", "right"]
+
+[tui.keymap.vim_operator]
+motion_left = "j"
+motion_down = "k"
+motion_up = "l"
+motion_right = ";"
+
+[tui.keymap.editor]
+move_left = ["alt-j", "left", "ctrl-b"]
+move_down = ["alt-k", "down", "ctrl-n"]
+move_up = ["alt-l", "up", "ctrl-p"]
+move_right = ["alt-;", "right", "ctrl-f"]
+
+[tui.keymap.global]
+focus_pane_left = "ctrl-x j"
+sidebar_down = "ctrl-x k"
+sidebar_up = "ctrl-x l"
+focus_pane_right = "ctrl-x ;"
