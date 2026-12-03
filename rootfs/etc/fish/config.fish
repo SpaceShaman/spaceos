@@ -41,7 +41,7 @@ if status is-interactive
     --dir-cache-time 1h \
     --daemon'
   alias boxu='fusermount3 -uz ~/box'
-  alias syncbox='rsync -av --size-only --delete --progress -e ssh box:Muzyka/ Muzyka/'
+  alias syncbox='rsync -av --size-only --delete --progress -e ssh box:Muzyka/ Music/'
   alias newsboat='newsboat \
     --config-file /etc/newsboat/config \
     --url-file /etc/newsboat/urls'
