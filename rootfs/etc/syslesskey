@@ -1,0 +1,6 @@
+#command
+j noaction
+k forw-line
+l back-line
+K noaction 10k
+L noaction 10l
