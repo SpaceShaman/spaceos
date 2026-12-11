@@ -327,7 +327,7 @@ I love aliases. Life is too short to type the same long command over and over, a
 | `Mod + Enter` | Open Alacritty. |
 | `Mod + R` | Open the Rofi application launcher. |
 | `Mod + B` | Open Firefox. |
-| `Mod + G` | Open ChatGPT. |
+| `Mod + G` | Open Codex CLI. |
 | `Mod + T` | Toggle the light/dark theme. |
 | `Mod + Escape` | Show or hide Waybar. |
 | `Mod + Shift + Escape` | Toggle the left monitor between landscape and portrait orientation. |
