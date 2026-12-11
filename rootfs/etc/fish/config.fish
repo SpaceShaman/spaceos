@@ -9,6 +9,7 @@ if status is-interactive
   export PATH="$HOME/.local/bin:$PATH"
   export EDITOR=nvim
   export ZK_NOTEBOOK_DIR="$HOME/notes"
+  export MANPAGER="bat -plman --strip-ansi=always"
   set -gx TASKRC "$HOME/tasks/taskrc"
   alias o=open
   alias w=wlctl
