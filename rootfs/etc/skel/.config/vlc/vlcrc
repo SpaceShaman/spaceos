@@ -1,0 +1,4 @@
+qt-dark-palette=1
+control=gestures:pause_click
+video-filter=pause_click
+pause-click-mouse-button=1

@@ -161,6 +161,7 @@ RUN set -eux \
         qbittorrent \
         vlc \
         vlc-plugins-freeworld \
+        vlc-plugin-pause-click \
         libavcodec-freeworld \
         gimp \
         filezilla \
