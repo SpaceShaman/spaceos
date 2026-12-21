@@ -89,9 +89,6 @@ jobs:
           context: .
           layers: true
           oci: true
-          extra-args: |
-            --cache-from ${{ steps.names.outputs.registry }}/spaceos-build-cache
-            --cache-to ${{ steps.names.outputs.registry }}/spaceos-build-cache
           build-args: |
             BASE_IMAGE=${{ inputs.base-image }}
             SPACEOS_VERSION=${{ inputs.version }}
