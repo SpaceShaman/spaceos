@@ -117,6 +117,7 @@ RUN set -eux \
         swappy \
         wf-recorder \
         bluez \
+        pipewire-codec-aptx \
     && : "Development and command-line tools" \
     && dnf5 install -y \
         jq \
