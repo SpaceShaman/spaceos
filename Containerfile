@@ -323,6 +323,7 @@ RUN printf '%s\n' \
     "VERSION_ID=\"${SPACEOS_VERSION}\"" \
     "BUILD_ID=\"${SPACEOS_BUILD_ID}\"" \
     "PRETTY_NAME=\"SpaceOS ${SPACEOS_VERSION}\"" \
+    'DEFAULT_HOSTNAME="spaceos"' \
     'HOME_URL="https://github.com/SpaceShaman/spaceos"' \
     'DOCUMENTATION_URL="https://github.com/SpaceShaman/spaceos"' \
     'BUG_REPORT_URL="https://github.com/SpaceShaman/spaceos/issues"' \
@@ -330,8 +331,6 @@ RUN printf '%s\n' \
     && ln -sfn ../usr/lib/os-release /etc/os-release \
     && rm -f /etc/system-release \
     && printf 'SpaceOS\n' >/etc/system-release
-
-RUN hostnamectl set-hostname spaceos
 
 
 # ============================================================
