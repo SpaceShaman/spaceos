@@ -49,7 +49,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          image=$(scripts/resolve-base-image.sh quay.io/fedora/fedora-bootc:44)
+          image=$(scripts/resolve-base-image.sh quay.io/fedora/fedora-bootc:45)
           printf 'image=%s\n' "$image" >>"$GITHUB_OUTPUT"
           printf 'digest=%s\n' "${image##*@}" >>"$GITHUB_OUTPUT"
 

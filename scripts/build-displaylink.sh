@@ -31,7 +31,7 @@ kernel_release=${kernel_version#*-}
 kernel_arch=${kernel_version##*.}
 kernel_release=${kernel_release%.*}
 
-rpm --import "/etc/pki/rpm-gpg/RPM-GPG-KEY-fedora-${fedora_version}-primary"
+rpm --import "/usr/share/pki/rpm-gpg/RPM-GPG-KEY-fedora-${fedora_version}-primary"
 
 for package in kernel-devel kernel-devel-matched; do
     rpm_path="/tmp/${package}.rpm"

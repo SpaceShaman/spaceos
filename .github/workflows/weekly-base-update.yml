@@ -67,7 +67,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          image=$(scripts/resolve-base-image.sh quay.io/fedora/fedora-bootc:44)
+          image=$(scripts/resolve-base-image.sh quay.io/fedora/fedora-bootc:45)
           printf 'image=%s\n' "$image" >>"$GITHUB_OUTPUT"
           printf 'digest=%s\n' "${image##*@}" >>"$GITHUB_OUTPUT"
 
@@ -123,7 +123,7 @@ jobs:
       tags: ${{ format('{0} auto', needs.prepare.outputs.dated-tag) }}
 
   prune:
-    needs: [prepare, image]
+    needs: [ prepare, image ]
     if: needs.prepare.outputs.changed == 'true' && needs.image.result == 'success'
     runs-on: ubuntu-24.04
     permissions:
