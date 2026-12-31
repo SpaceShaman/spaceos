@@ -1,4 +1,4 @@
-ARG FEDORA_VERSION=44
+ARG FEDORA_VERSION=45
 ARG BASE_IMAGE=quay.io/fedora/fedora-bootc:${FEDORA_VERSION}
 ARG FEDORA_SIGNING_KEY_ID=6d9f90a6
 ARG SPACEOS_VERSION=0.0.0-devel
@@ -142,6 +142,7 @@ RUN set -eux \
         "${SOPS_RPM_URL}" \
         age \
         task \
+        lazygit \
     && : "Container tools" \
     && dnf5 install -y \
         podman \
@@ -201,18 +202,6 @@ RUN set -eux \
     && chmod 0755 /usr/bin/zk \
     && zk --version \
     && rm -f /tmp/zk.tar.gz
-
-# LazyGit - A simple terminal UI for git commands
-ADD https://github.com/jesseduffield/lazygit/releases/download/v0.65.1/lazygit_0.65.1_linux_x86_64.tar.gz /tmp/lazygit.tar.gz
-RUN set -eux \
-    && printf '%s  %s\n' \
-        02beacbcda0fa342e50ae3480ba8147307353af3fb28e1d5f790e02329c201a6 \
-        /tmp/lazygit.tar.gz \
-    | sha256sum --check --strict \
-    && tar -xzf /tmp/lazygit.tar.gz -C /usr/bin lazygit \
-    && chmod 0755 /usr/bin/lazygit \
-    && lazygit --version \
-    && rm -f /tmp/lazygit.tar.gz
 
 # wlctl - TUI for managing wifi/ethernet/vpn
 ADD https://github.com/aashish-thapa/wlctl/releases/download/v0.1.10/wlctl-x86_64-unknown-linux-musl /usr/bin/wlctl
