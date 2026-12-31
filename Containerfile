@@ -331,6 +331,8 @@ RUN printf '%s\n' \
     && rm -f /etc/system-release \
     && printf 'SpaceOS\n' >/etc/system-release
 
+RUN hostnamectl set-hostname spaceos
+
 
 # ============================================================
 # Services and validation
